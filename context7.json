@@ -1,0 +1,8 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Spork Vercel AI SDK Tools (@spork-run/ai-sdk)",
+  "description": "Typed Vercel AI SDK tool() helpers for Spork API — headless Chromium screenshots, URL to Markdown, structured JSON extraction, HTML to PDF, background removal, image transforms, Whisper audio transcription, and FLUX.2 image generation.",
+  "folders": ["src"],
+  "excludeFolders": ["node_modules", "dist"],
+  "public_key": "pk_2IRKYSqRpMZAw9HIAgIk9"
+}

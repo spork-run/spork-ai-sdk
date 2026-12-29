@@ -1,0 +1,78 @@
+{
+  "name": "@spork-run/ai-sdk",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK tools for Spork API — screenshots, URL to Markdown, structured JSON extraction, HTML to PDF, background removal, image transforms, Whisper transcription, and FLUX.2 image generation.",
+  "license": "MIT",
+  "author": "Spork <dev@spork.run> (https://spork.run)",
+  "homepage": "https://spork.run/docs/ai-sdk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spork-run/spork-ai-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/spork-run/spork-ai-sdk/issues"
+  },
+  "keywords": [
+    "ai-sdk",
+    "vercel-ai-sdk",
+    "ai",
+    "agents",
+    "tools",
+    "spork",
+    "screenshot",
+    "markdown",
+    "html-to-pdf",
+    "background-removal",
+    "whisper",
+    "flux",
+    "web-scraping"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "@spork-run/sdk": "^0.4.0"
+  },
+  "peerDependencies": {
+    "ai": "^5.0.0 || ^6.0.0 || ^7.0.0",
+    "zod": "^3.25.76 || ^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ai": "^7.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0",
+    "zod": "^4.1.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
